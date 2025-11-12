@@ -1,0 +1,16 @@
+{% extends "layout.html" %}
+{% block content %}
+<h2>Adicionar Item</h2>
+<form method="post">
+  <div class="mb-3">
+    <label class="form-label">Título</label>
+    <input class="form-control" name="title" required>
+  </div>
+  <div class="mb-3">
+    <label class="form-label">Descrição</label>
+    <textarea class="form-control" name="description" rows="3"></textarea>
+  </div>
+  <button class="btn btn-success">Salvar</button>
+  <a class="btn btn-secondary" href="{{ url_for('index') }}">Cancelar</a>
+</form>
+{% endblock %}
